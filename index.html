@@ -1,50 +1,187 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080a10">
-<meta name="description" content="Ashraf Abdul — wisdom, faith, learning and personal growth.">
-<meta property="og:title" content="Ashraf Abdul | Brain Speaker"><meta property="og:description" content="Wisdom. Faith. Growth.">
-<title>Ashraf Abdul | Brain Speaker</title>
+<meta name="description" content="Ashraf Abdul — personal brand focused on wisdom, faith, learning and growth.">
+<title>Ashraf Abdul | Personal Brand</title>
 <style>
-:root{--bg:#080a10;--panel:#111724;--gold:#e1bd68;--blue:#36a9ff;--ink:#f5f6fa;--muted:#a8afbd;--line:rgba(255,255,255,.11);--max:1160px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:radial-gradient(ellipse at 78% 5%,rgba(35,119,190,.16),transparent 31%),radial-gradient(ellipse at 6% 37%,rgba(225,189,104,.08),transparent 28%),var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 42px));margin:auto}
-header{position:sticky;top:0;z-index:20;background:rgba(8,10,16,.9);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}.logo{font-size:14px;font-weight:900;letter-spacing:.13em}.logo b{color:var(--gold)}.navlinks{display:flex;gap:22px;color:#c7ccd6;font-size:13px}.navlinks a:hover{color:var(--gold)}.navtools{display:flex;gap:9px}.lang,.menu{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:9px 12px;font-size:12px;font-weight:850;cursor:pointer}.menu{display:none}
-.hero{min-height:670px;display:grid;grid-template-columns:1.08fr .92fr;gap:58px;align-items:center;padding:70px 0 82px}.eyebrow,.kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);font-weight:850}.hero h1{font-size:clamp(49px,7vw,86px);line-height:.98;letter-spacing:-.06em;margin:19px 0 22px}.hero h1 span{color:var(--gold)}.lead{font-size:18px;color:var(--muted);max-width:590px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:7px;padding:13px 19px;font-size:13px;font-weight:850;border:1px solid rgba(225,189,104,.7);transition:.2s}.primary{background:linear-gradient(115deg,#d7ae51,#f2d98e);color:#11131a}.secondary{border-color:rgba(54,169,255,.6);background:rgba(54,169,255,.07)}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
-.portrait-wrap{position:relative;max-width:450px;margin:auto}.portrait-frame{padding:10px;border:1px solid rgba(225,189,104,.45);border-radius:190px 190px 22px 22px;background:linear-gradient(145deg,rgba(225,189,104,.15),rgba(54,169,255,.08));box-shadow:0 25px 90px #0006}.portrait{display:block;width:100%;height:510px;object-fit:cover;object-position:50% 34%;border-radius:180px 180px 15px 15px}.portrait-tag{position:absolute;bottom:28px;left:-26px;padding:13px 17px;border:1px solid var(--line);border-radius:9px;background:#111724;box-shadow:0 15px 35px #0008;font-size:11px;letter-spacing:.14em;color:var(--gold);font-weight:850}.glow{position:absolute;inset:9% -10% 5%;z-index:-1;background:radial-gradient(ellipse,rgba(54,169,255,.16),transparent 65%);filter:blur(25px)}
-section{padding:85px 0;border-top:1px solid var(--line)}.section-head{max-width:700px;margin-bottom:35px}.section-head h2{font-size:clamp(32px,4.5vw,51px);letter-spacing:-.045em;line-height:1.08;margin:10px 0}.section-head p{color:var(--muted);margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.copy{font-size:17px;color:#c9ced8}.quote{padding:27px 29px;border-left:2px solid var(--gold);background:linear-gradient(110deg,rgba(225,189,104,.09),rgba(54,169,255,.05));font-size:22px;font-weight:700;line-height:1.45}.cards,.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card,.post{padding:24px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018))}.card{min-height:210px}.number,.post small{color:var(--blue);font-size:10px;font-weight:900;letter-spacing:.16em}.card h3{font-size:21px;margin:25px 0 8px}.card p,.post p{font-size:14px;color:var(--muted);margin:0}.post{background:var(--panel)}.post h3{font-size:18px;line-height:1.3;margin:13px 0 8px}.note{margin-top:18px;color:#8790a0;font-size:12px}.values{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.value{padding:20px;border:1px solid var(--line);border-radius:9px;color:#cbd0d9;background:#ffffff06}.value strong{display:block;color:var(--gold);margin-bottom:5px}.connect{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:34px;border:1px solid #36a9ff55;border-radius:14px;background:linear-gradient(110deg,#36a9ff16,#e1bd6810)}.connect h2{font-size:clamp(28px,4vw,43px);line-height:1.1;margin:8px 0}.connect p{margin:0;color:var(--muted)}footer{padding:28px 0;color:#8790a0;font-size:12px;border-top:1px solid var(--line)}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.top{position:fixed;right:18px;bottom:18px;border:1px solid var(--line);border-radius:50%;width:43px;height:43px;background:var(--panel);color:var(--gold);font-size:20px;cursor:pointer;opacity:0;pointer-events:none}.top.show{opacity:1;pointer-events:auto}
-@media(max-width:800px){.navlinks{display:none;position:absolute;top:73px;left:0;right:0;padding:18px 22px;background:#0c111c;border-bottom:1px solid var(--line);flex-direction:column}.navlinks.open{display:flex}.menu{display:inline-block}.hero{grid-template-columns:1fr;gap:34px;padding:52px 0 62px;min-height:0}.hero-copy{order:2}.portrait-wrap{order:1;max-width:330px}.portrait{height:390px}.hero h1{font-size:clamp(48px,13vw,68px)}.about-grid{grid-template-columns:1fr;gap:20px}.cards,.blog-grid{grid-template-columns:1fr}.card{min-height:0}.card h3{margin-top:17px}.values{grid-template-columns:1fr}.connect{align-items:flex-start;flex-direction:column}section{padding:64px 0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-</style></head>
+:root{--bg:#080a10;--panel:#10141e;--gold:#d9b45b;--blue:#36a7ff;--text:#f5f6fa;--muted:#a4a9b6;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 8%,rgba(28,102,170,.17),transparent 34%),radial-gradient(ellipse at 12% 35%,rgba(217,180,91,.09),transparent 30%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(8,10,16,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;letter-spacing:.12em;font-size:14px}.brand span{color:var(--gold)}.links{display:flex;gap:25px;color:#c7cad2;font-size:13px}.links a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:9px;padding:8px 11px}
+.hero{min-height:680px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px;padding:80px 0 95px}.eyebrow{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.24em;text-transform:uppercase}.hero h1{font-size:clamp(48px,7vw,82px);line-height:.98;letter-spacing:-.055em;margin:20px 0}.hero h1 em{font-style:normal;color:var(--gold)}.lead{color:var(--muted);font-size:18px;max-width:560px}.actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:7px;font-weight:750;font-size:13px;letter-spacing:.02em;border:1px solid var(--gold)}.primary{background:linear-gradient(110deg,#d9b45b,#f2d88c);color:#101116}.secondary{color:var(--text);border-color:rgba(54,167,255,.55)}.hero-art{min-height:430px;position:relative;display:grid;place-items:center}.orbit{width:min(390px,85vw);aspect-ratio:1;border-radius:50%;border:1px solid rgba(217,180,91,.42);display:grid;place-items:center;position:relative;box-shadow:0 0 90px rgba(54,167,255,.08),inset 0 0 65px rgba(217,180,91,.05)}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(54,167,255,.28);border-radius:50%;inset:25px}.orbit:after{inset:53px;border-color:rgba(255,255,255,.08)}.monogram{font-size:clamp(100px,18vw,180px);font-weight:900;letter-spacing:-.12em;padding-right:.12em;color:transparent;background:linear-gradient(145deg,#fff1bd 10%,#d9b45b 48%,#36a7ff 95%);background-clip:text;-webkit-background-clip:text;text-shadow:0 18px 60px rgba(0,0,0,.4)}.orbit-label{position:absolute;bottom:5%;right:0;background:#10141e;border:1px solid var(--line);padding:12px 16px;border-radius:8px;color:#d9dce4;font-size:11px;letter-spacing:.16em}
+section{padding:88px 0;border-top:1px solid var(--line)}.section-head{max-width:650px;margin-bottom:35px}.kicker{font-size:11px;letter-spacing:.2em;color:var(--gold);font-weight:800;text-transform:uppercase}.section-head h2{font-size:clamp(32px,4vw,48px);line-height:1.1;letter-spacing:-.04em;margin:10px 0}.section-head p{color:var(--muted);margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:start}.about-copy{font-size:18px;color:#c8ccd5}.statement{padding:26px;border-left:2px solid var(--gold);background:linear-gradient(110deg,rgba(217,180,91,.09),rgba(54,167,255,.04));font-size:22px;font-weight:650}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:26px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));border:1px solid var(--line);border-radius:12px;min-height:220px}.num{font-size:12px;color:var(--blue);letter-spacing:.15em;font-weight:800}.card h3{margin:28px 0 8px;font-size:21px}.card p{color:var(--muted);font-size:14px;margin:0}.values{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.value{border:1px solid var(--line);padding:20px;border-radius:9px;color:#d9dce4}.value strong{display:block;color:var(--gold);margin-bottom:5px}.contact{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:34px;border:1px solid rgba(54,167,255,.28);border-radius:14px;background:linear-gradient(110deg,rgba(54,167,255,.08),rgba(217,180,91,.06))}.contact h2{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:8px 0}.contact p{color:var(--muted);margin:0}.contact .btn{white-space:nowrap}footer{padding:28px 0;color:#818796;font-size:12px;border-top:1px solid var(--line)}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){.links{display:none;position:absolute;top:71px;left:0;right:0;background:#0c1018;padding:18px 22px;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.hero{grid-template-columns:1fr;padding:70px 0 60px;gap:10px;min-height:auto}.hero-art{min-height:300px;grid-row:1}.orbit{width:280px}.hero-copy{grid-row:2}.hero h1{font-size:58px}.about-grid{grid-template-columns:1fr;gap:25px}.cards{grid-template-columns:1fr}.card{min-height:175px}.card h3{margin-top:18px}.values{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}section{padding:65px 0}}
+
+.library-intro{color:var(--muted);max-width:720px;margin-top:-12px;margin-bottom:28px}
+.library-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.book{border:1px solid var(--line);border-radius:12px;padding:23px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));display:flex;flex-direction:column;min-height:245px}
+.book-cover{height:95px;border-radius:8px;display:grid;place-items:center;font-size:32px;font-weight:900;letter-spacing:.08em;color:#101116;background:linear-gradient(135deg,#e8cf8b,#b58a36)}
+.book:nth-child(2) .book-cover{background:linear-gradient(135deg,#8bd0ff,#2674b4);color:#07111d}
+.book:nth-child(3) .book-cover{background:linear-gradient(135deg,#d6c4ff,#7862b4);color:#171126}
+.book:nth-child(4) .book-cover{background:linear-gradient(135deg,#a6d7b0,#39845a);color:#07170d}
+.book:nth-child(5) .book-cover{background:linear-gradient(135deg,#f1b5a5,#b75d50);color:#25100d}
+.book .tag{font-size:10px;letter-spacing:.15em;color:var(--blue);font-weight:800;margin-top:18px;text-transform:uppercase}
+.book h3{margin:7px 0;font-size:19px}
+.book p{color:var(--muted);font-size:13px;margin:0 0 18px}
+.book button{margin-top:auto;cursor:pointer;background:transparent;color:var(--gold);border:1px solid rgba(217,180,91,.55);border-radius:7px;padding:11px 14px;font-weight:750;text-align:left}
+.reader{display:none;margin-top:28px;border:1px solid rgba(54,167,255,.3);border-radius:12px;padding:clamp(20px,4vw,38px);background:rgba(16,20,30,.85)}
+.reader.open{display:block}.reader-top{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.reader h3{font-size:clamp(25px,4vw,36px);margin:12px 0}.reader-body{max-width:780px;color:#d4d7df}.reader-body h4{color:var(--gold);margin:24px 0 6px}.reader-body p{margin:8px 0 14px}.reader-close{cursor:pointer;background:none;color:#d4d7df;border:1px solid var(--line);border-radius:7px;padding:9px 12px}
+@media(max-width:760px){.library-grid{grid-template-columns:1fr}.book{min-height:220px}}
+
+
+.extra-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.extra-card{border:1px solid var(--line);border-radius:12px;padding:23px;background:linear-gradient(145deg,rgba(255,255,255,.05),rgba(255,255,255,.015))}
+.extra-card .symbol{font-size:25px;color:var(--gold)}
+.extra-card h3{margin:12px 0 7px;font-size:19px}
+.extra-card p{color:var(--muted);font-size:14px;margin:0}
+.article-list{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.article-item{padding:22px;border:1px solid var(--line);border-radius:10px}
+.article-item small{color:var(--blue);letter-spacing:.12em;text-transform:uppercase;font-weight:800}
+.article-item h3{margin:8px 0}.article-item p{color:var(--muted);font-size:14px;margin:0}
+.skill-list{display:flex;flex-wrap:wrap;gap:10px}
+.skill-list span{border:1px solid rgba(217,180,91,.35);color:#e4d3a6;border-radius:30px;padding:9px 14px;font-size:13px}
+.project-note{border-left:2px solid var(--blue);padding:18px 22px;background:rgba(54,167,255,.05);color:#c9d2df}
+@media(max-width:760px){.extra-grid,.article-list{grid-template-columns:1fr}.links{max-height:75vh;overflow:auto}}
+
+</style>
+</head>
 <body>
-<header><div class="wrap nav"><a class="logo" href="#home">ASHRAF <b>ABDUL</b></a>
-<nav class="navlinks" id="navlinks"><a href="#about" data-en="About" data-sw="Kuhusu">About</a><a href="#focus" data-en="Focus" data-sw="Maudhui">Focus</a><a href="#journal" data-en="Journal" data-sw="Makala">Journal</a><a href="#principles" data-en="Principles" data-sw="Misingi">Principles</a><a href="#contact" data-en="Contact" data-sw="Mawasiliano">Contact</a></nav>
-<div class="navtools"><button class="lang" id="lang" type="button">SW</button><button class="menu" id="menu" type="button" aria-expanded="false">Menu</button></div></div></header>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">ASHRAF <span>ABDUL</span></a>
+<div class="links" id="navlinks"><a href="#about">About</a><a href="#focus">What I Share</a><a href="#library">Library</a><a href="#articles">Articles</a><a href="#tech">Technology</a><a href="#islamic">Islamic</a><a href="#projects">Projects</a><a href="#connect">Contact</a></div>
+<button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+</nav></div></header>
 <main>
-<div class="wrap hero" id="home"><div class="hero-copy">
-<div class="eyebrow" data-en="PERSONAL BRAND · THE BRIGHT BOY" data-sw="UTAMBULISHO BINAFSI · THE BRIGHT BOY">PERSONAL BRAND · THE BRIGHT BOY</div>
-<h1 data-en="Think with <span>purpose.</span><br>Grow with faith." data-sw="Fikiri kwa <span>kusudi.</span><br>Kuza maisha kwa imani.">Think with <span>purpose.</span><br>Grow with faith.</h1>
-<p class="lead" data-en="I'm Ashraf Abdul. I share ideas, useful lessons and reflections around wisdom, faith, learning and personal growth. This is a place to think deeply, stay curious and keep moving forward." data-sw="Mimi ni Ashraf Abdul. Ninashiriki mawazo, mafunzo na tafakari kuhusu hekima, imani, elimu na maendeleo binafsi. Hapa ni mahali pa kufikiri kwa kina, kuendelea kujifunza na kusonga mbele.">I'm Ashraf Abdul. I share ideas, useful lessons and reflections around wisdom, faith, learning and personal growth. This is a place to think deeply, stay curious and keep moving forward.</p>
-<div class="actions"><a class="btn primary" href="#about" data-en="Explore my story →" data-sw="Fahamu kuhusu mimi →">Explore my story →</a><a class="btn secondary" href="https://www.instagram.com/thebrightboy_008/" target="_blank" rel="noopener">Instagram ↗</a></div></div>
-<div class="portrait-wrap"><div class="glow"></div><div class="portrait-frame"><img class="portrait" src="assets/ashraf-portrait.png" alt="Portrait of Ashraf Abdul"></div><div class="portrait-tag">WISDOM · FAITH · GROWTH</div></div></div>
-<section id="about"><div class="wrap"><div class="section-head"><div class="kicker" data-en="01 / ABOUT" data-sw="01 / KUHUSU">01 / ABOUT</div><h2 data-en="Curious mind. Clear direction." data-sw="Akili yenye udadisi. Mwelekeo ulio wazi.">Curious mind. Clear direction.</h2><p data-en="A personal space built around learning, reflection and steady progress." data-sw="Jukwaa binafsi linalojengwa juu ya kujifunza, tafakari na maendeleo ya hatua kwa hatua.">A personal space built around learning, reflection and steady progress.</p></div>
-<div class="about-grid"><p class="copy" data-en="I'm Ashraf Abdul, known online as The Bright Boy. I believe growth begins with a willingness to learn, the discipline to keep going and the humility to improve. Through this platform, I share thoughts and reminders that encourage a more intentional life." data-sw="Mimi ni Ashraf Abdul, ninayetambulika mtandaoni kama The Bright Boy. Ninaamini maendeleo huanza kwa utayari wa kujifunza, nidhamu ya kuendelea na unyenyekevu wa kujiboresha. Kupitia jukwaa hili, ninashiriki mawazo na vikumbusho vinavyohamasisha maisha yenye kusudi.">I'm Ashraf Abdul, known online as The Bright Boy. I believe growth begins with a willingness to learn, the discipline to keep going and the humility to improve. Through this platform, I share thoughts and reminders that encourage a more intentional life.</p><div class="quote" data-en="“Big dreams need more than words. They need knowledge, patience and consistent action.”" data-sw="“Ndoto kubwa zinahitaji zaidi ya maneno. Zinahitaji maarifa, subira na juhudi za kudumu.”">“Big dreams need more than words. They need knowledge, patience and consistent action.”</div></div></div></section>
-<section id="focus"><div class="wrap"><div class="section-head"><div class="kicker" data-en="02 / WHAT I SHARE" data-sw="02 / NINACHOSHIRIKI">02 / WHAT I SHARE</div><h2 data-en="Ideas worth carrying forward." data-sw="Mawazo yenye thamani ya kuendelezwa.">Ideas worth carrying forward.</h2><p data-en="Three themes shape the content and conversations on this platform." data-sw="Mada tatu zinazoongoza maudhui na mazungumzo katika jukwaa hili.">Three themes shape the content and conversations on this platform.</p></div>
-<div class="cards"><article class="card"><div class="number">01 — KNOWLEDGE</div><h3 data-en="Wisdom & learning" data-sw="Hekima na elimu">Wisdom & learning</h3><p data-en="Practical lessons, thoughtful ideas and perspectives that make learning part of everyday life." data-sw="Mafunzo ya vitendo, mawazo ya kina na mitazamo inayofanya kujifunza kuwa sehemu ya maisha ya kila siku.">Practical lessons, thoughtful ideas and perspectives that make learning part of everyday life.</p></article>
-<article class="card"><div class="number">02 — FAITH</div><h3 data-en="Faith & reflection" data-sw="Imani na tafakari">Faith & reflection</h3><p data-en="Islamic reminders and reflections that encourage sincerity, good character and a stronger connection with Allah." data-sw="Vikumbusho na tafakari za Kiislamu zinazohimiza ikhlasi, tabia njema na uhusiano imara zaidi na Allah.">Islamic reminders and reflections that encourage sincerity, good character and a stronger connection with Allah.</p></article>
-<article class="card"><div class="number">03 — PROGRESS</div><h3 data-en="Growth & discipline" data-sw="Maendeleo na nidhamu">Growth & discipline</h3><p data-en="Motivation, habits and honest reminders about taking responsibility for personal development." data-sw="Hamasa, mazoea mazuri na vikumbusho vya kuwajibika kwa maendeleo binafsi.">Motivation, habits and honest reminders about taking responsibility for personal development.</p></article></div></div></section>
-<section id="journal"><div class="wrap"><div class="section-head"><div class="kicker" data-en="03 / JOURNAL" data-sw="03 / MAKALA">03 / JOURNAL</div><h2 data-en="Notes for a more intentional life." data-sw="Mawazo ya maisha yenye kusudi.">Notes for a more intentional life.</h2><p data-en="A starting collection of themes for future articles and reflections." data-sw="Mkusanyiko wa mwanzo wa mada za makala na tafakari zijazo.">A starting collection of themes for future articles and reflections.</p></div>
-<div class="blog-grid"><article class="post"><small>WISDOM / 01</small><h3 data-en="The value of staying curious" data-sw="Thamani ya kuendelea kuwa mdadisi">The value of staying curious</h3><p data-en="Learning does not end with a classroom. Ask better questions, read widely and remain open to new understanding." data-sw="Kujifunza hakuishii darasani. Uliza maswali bora, soma kwa upana na uwe tayari kupokea uelewa mpya.">Learning does not end with a classroom. Ask better questions, read widely and remain open to new understanding.</p></article>
-<article class="post"><small>FAITH / 02</small><h3 data-en="Let good character lead" data-sw="Acha tabia njema iongoze">Let good character lead</h3><p data-en="Knowledge is most meaningful when it is reflected in honesty, patience, kindness and how we treat others." data-sw="Maarifa huwa na maana zaidi yanapoonekana katika ukweli, subira, wema na namna tunavyowatendea wengine.">Knowledge is most meaningful when it is reflected in honesty, patience, kindness and how we treat others.</p></article>
-<article class="post"><small>GROWTH / 03</small><h3 data-en="Small steps, consistent effort" data-sw="Hatua ndogo, juhudi za kudumu">Small steps, consistent effort</h3><p data-en="Progress is built through repeatable actions. Choose a useful next step and give it your attention." data-sw="Maendeleo hujengwa kwa vitendo vinavyorudiwa. Chagua hatua inayofuata yenye manufaa na ipe umakini wako.">Progress is built through repeatable actions. Choose a useful next step and give it your attention.</p></article></div>
-<p class="note" data-en="These are introductory reflections, not published long-form articles. Add your own verified writing as the site grows." data-sw="Haya ni matangulizi ya tafakari, si makala ndefu zilizochapishwa. Ongeza maandishi yako yaliyohakikiwa kadiri tovuti inavyokua.">These are introductory reflections, not published long-form articles. Add your own verified writing as the site grows.</p></div></section>
-<section id="principles"><div class="wrap"><div class="section-head"><div class="kicker" data-en="04 / PRINCIPLES" data-sw="04 / MISIMAMO">04 / PRINCIPLES</div><h2 data-en="What this brand stands for." data-sw="Mambo yanayoongoza utambulisho huu.">What this brand stands for.</h2></div>
-<div class="values"><div class="value"><strong data-en="Curiosity" data-sw="Udadisi">Curiosity</strong><span data-en="Keep asking, reading and learning." data-sw="Endelea kuuliza, kusoma na kujifunza.">Keep asking, reading and learning.</span></div><div class="value"><strong data-en="Discipline" data-sw="Nidhamu">Discipline</strong><span data-en="Let consistent action speak." data-sw="Acha juhudi za kudumu ziongee.">Let consistent action speak.</span></div><div class="value"><strong data-en="Humility" data-sw="Unyenyekevu">Humility</strong><span data-en="Stay teachable as you grow." data-sw="Endelea kuwa tayari kujifunza unapokua.">Stay teachable as you grow.</span></div></div></div></section>
-<section id="contact"><div class="wrap"><div class="connect"><div><div class="kicker" data-en="05 / CONNECT" data-sw="05 / WASILIANA">05 / CONNECT</div><h2 data-en="Stay connected." data-sw="Endelea kuwasiliana.">Stay connected.</h2><p data-en="Follow the journey and join the conversation on Instagram." data-sw="Fuatilia safari hii na ushiriki mazungumzo kupitia Instagram.">Follow the journey and join the conversation on Instagram.</p></div><a class="btn primary" href="https://www.instagram.com/thebrightboy_008/" target="_blank" rel="noopener">Instagram @thebrightboy_008 ↗</a></div></div></section>
-</main><footer><div class="wrap foot"><span>© <span id="year"></span> Ashraf Abdul. <span data-en="All rights reserved." data-sw="Haki zote zimehifadhiwa.">All rights reserved.</span></span><span>MR PERFECT · BRAIN SPEAKER</span></div></footer>
-<button class="top" id="top" aria-label="Back to top">↑</button>
+<div class="wrap hero" id="home">
+<div class="hero-copy">
+<div class="eyebrow">Personal brand · The Bright Boy</div>
+<h1>Think with <em>purpose.</em><br>Grow with faith.</h1>
+<p class="lead">I'm Ashraf Abdul. This is a space for ideas, useful lessons and steady personal growth — guided by curiosity, discipline and faith.</p>
+<div class="actions"><a class="btn primary" href="#about">Discover my story</a><a class="btn secondary" href="https://www.instagram.com/thebrightboy_008/" target="_blank" rel="noopener">Follow on Instagram ↗</a></div>
+</div>
+<div class="hero-art" aria-label="AA monogram graphic"><div class="orbit"><div class="monogram">AA</div></div><div class="orbit-label">WISDOM · FAITH · GROWTH</div></div>
+</div>
+<section id="about"><div class="wrap">
+<div class="section-head"><div class="kicker">01 / About</div><h2>Curious mind. Clear direction.</h2><p>A personal space built around learning, reflection and becoming better through consistent effort.</p></div>
+<div class="about-grid"><p class="about-copy">I'm Ashraf Abdul, also known online as <strong>The Bright Boy</strong>. I believe progress starts with a willingness to learn, the discipline to keep going and the humility to keep improving. Through this platform, I share thoughts and reminders that encourage a more intentional life.</p><div class="statement">“Big dreams need more than words. They need knowledge, patience and consistent action.”</div></div>
+</div></section>
+<section id="focus"><div class="wrap">
+<div class="section-head"><div class="kicker">02 / What I share</div><h2>Ideas worth carrying forward.</h2><p>Three themes shape the content and conversations on this platform.</p></div>
+<div class="cards">
+<article class="card"><div class="num">01 — KNOWLEDGE</div><h3>Wisdom & learning</h3><p>Practical lessons, thoughtful ideas and perspectives that make learning part of everyday life.</p></article>
+<article class="card"><div class="num">02 — FAITH</div><h3>Faith & reflection</h3><p>Islamic reminders and reflections that encourage sincerity, good character and a stronger connection with Allah.</p></article>
+<article class="card"><div class="num">03 — PROGRESS</div><h3>Growth & discipline</h3><p>Motivation, habits and honest reminders about taking responsibility for your own development.</p></article>
+</div>
+</div></section>
+
+<section id="library"><div class="wrap">
+<div class="section-head"><div class="kicker">03 / Digital library</div><h2>Read. Reflect. Apply.</h2><p>A small online library of original reading notes, written for this website.</p></div>
+<p class="library-intro">Choose a title and read it here without downloading a file. New original articles can be added over time. These are learning notes, not a replacement for qualified teachers or trusted religious scholarship.</p>
+<div class="library-grid">
+<article class="book"><div class="book-cover">01</div><div class="tag">Wisdom & learning</div><h3>The Habit of Learning</h3><p>How curiosity, questions and steady practice build useful knowledge.</p><button data-book="learning">Read online →</button></article>
+<article class="book"><div class="book-cover">02</div><div class="tag">Faith & reflection</div><h3>Knowledge and Good Character</h3><p>Why learning should be joined with humility, honesty and good conduct.</p><button data-book="character">Read online →</button></article>
+<article class="book"><div class="book-cover">03</div><div class="tag">Personal development</div><h3>Discipline Over Excuses</h3><p>A practical guide to setting priorities and keeping small promises.</p><button data-book="discipline">Read online →</button></article>
+<article class="book"><div class="book-cover">04</div><div class="tag">Science & technology</div><h3>Think Like a Problem Solver</h3><p>Use observation, evidence and logical steps to understand problems.</p><button data-book="science">Read online →</button></article>
+<article class="book"><div class="book-cover">05</div><div class="tag">English learning</div><h3>Build Your English Every Day</h3><p>A simple routine for vocabulary, reading and clear communication.</p><button data-book="english">Read online →</button></article>
+</div>
+<article class="reader" id="reader" aria-live="polite">
+<div class="reader-top"><span class="kicker" id="reader-category">ONLINE READING</span><button class="reader-close" id="close-reader">Close reader ✕</button></div>
+<h3 id="reader-title"></h3><div class="reader-body" id="reader-body"></div>
+</article>
+</div></section>
+
+
+<section id="articles"><div class="wrap">
+<div class="section-head"><div class="kicker">06 / Articles & journal</div><h2>Ideas, explained clearly.</h2><p>Short original articles and reflections for curious readers.</p></div>
+<div class="article-list">
+<article class="article-item"><small>Learning</small><h3>Why asking questions matters</h3><p>Good questions help us understand a subject instead of memorising information without meaning.</p></article>
+<article class="article-item"><small>Mindset</small><h3>Progress is built in private</h3><p>Skills develop through practice, patience and reviewing mistakes—not only through public recognition.</p></article>
+<article class="article-item"><small>Digital life</small><h3>Use technology with purpose</h3><p>Choose tools that help you learn, create and solve problems. Manage distractions deliberately.</p></article>
+<article class="article-item"><small>Character</small><h3>Let knowledge improve conduct</h3><p>Being informed should also make us more responsible, fair and willing to listen.</p></article>
+</div>
+</div></section>
+
+<section id="islamic"><div class="wrap">
+<div class="section-head"><div class="kicker">07 / Islamic corner</div><h2>Faith, reflection & good character.</h2><p>A space for reminders and learning, with care for accuracy and context.</p></div>
+<div class="extra-grid">
+<article class="extra-card"><div class="symbol">☾</div><h3>Qur’an reflections</h3><p>Thoughtful reflections on themes and lessons from the Qur’an, with references added when publishing specific verses.</p></article>
+<article class="extra-card"><div class="symbol">✦</div><h3>Daily reminders</h3><p>Short reminders about sincerity, patience, gratitude, kindness and personal responsibility.</p></article>
+<article class="extra-card"><div class="symbol">◇</div><h3>Islamic knowledge</h3><p>Beginner-friendly learning notes that distinguish verified teachings from personal reflections.</p></article>
+</div>
+</div></section>
+
+<section id="tech"><div class="wrap">
+<div class="section-head"><div class="kicker">08 / Technology & learning</div><h2>Explore how things work.</h2><p>Technology is a tool for learning, building and solving real problems.</p></div>
+<div class="extra-grid">
+<article class="extra-card"><div class="symbol">⌘</div><h3>Computer skills</h3><p>Operating systems, office tools, file management and practical digital skills.</p></article>
+<article class="extra-card"><div class="symbol">⌁</div><h3>Web development</h3><p>Learning HTML, CSS and JavaScript by building useful, accessible websites.</p></article>
+<article class="extra-card"><div class="symbol">◎</div><h3>Digital safety</h3><p>Privacy, strong account security, responsible browsing and safer online habits.</p></article>
+</div>
+</div></section>
+
+<section id="education"><div class="wrap">
+<div class="section-head"><div class="kicker">09 / Science & education</div><h2>Understand the world.</h2><p>Learning notes and beginner explanations across school and general knowledge subjects.</p></div>
+<div class="extra-grid">
+<article class="extra-card"><div class="symbol">⚗</div><h3>Chemistry</h3><p>Explore matter, reactions, elements and the science behind everyday materials.</p></article>
+<article class="extra-card"><div class="symbol">⌬</div><h3>Biology</h3><p>Learn about living organisms, cells, ecosystems and human biology.</p></article>
+<article class="extra-card"><div class="symbol">🌍</div><h3>Geography</h3><p>Understand environments, maps, climate, resources and the relationship between people and places.</p></article>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<div class="section-head"><div class="kicker">10 / Projects & portfolio</div><h2>Learning by building.</h2><p>A growing record of experiments, practice work and personal projects.</p></div>
+<div class="project-note">This portfolio will show projects as they are completed. It does not claim experience or achievements that have not yet been demonstrated.</div>
+<div class="extra-grid" style="margin-top:18px">
+<article class="extra-card"><div class="symbol">01</div><h3>Personal website</h3><p>Building and improving this bilingual personal-brand platform.</p></article>
+<article class="extra-card"><div class="symbol">02</div><h3>Digital learning</h3><p>Practising computer skills and documenting useful learning resources.</p></article>
+<article class="extra-card"><div class="symbol">03</div><h3>Knowledge content</h3><p>Preparing short educational posts, reflections and explainers.</p></article>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<div class="section-head"><div class="kicker">11 / Skills in progress</div><h2>Skills I am developing.</h2><p>A transparent list of learning areas—not a claim of professional certification.</p></div>
+<div class="skill-list"><span>Communication</span><span>English practice</span><span>Computer literacy</span><span>HTML & CSS</span><span>Research skills</span><span>Critical thinking</span><span>Problem solving</span><span>Time management</span><span>Creative writing</span></div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+<div class="section-head"><div class="kicker">12 / Gallery</div><h2>Moments & milestones.</h2><p>A space for selected photos, project screenshots and meaningful milestones.</p></div>
+<div class="project-note">Gallery images can be added here when you choose which photos or project screenshots should be public. Your original profile photo can remain unchanged.</div>
+</div></section>
+
+<section id="values"><div class="wrap">
+<div class="section-head"><div class="kicker">13 / Principles</div><h2>What this brand stands for.</h2></div>
+<div class="values"><div class="value"><strong>Curiosity</strong>Keep asking, reading and learning.</div><div class="value"><strong>Discipline</strong>Let consistent action speak.</div><div class="value"><strong>Humility</strong>Stay teachable as you grow.</div></div>
+</div></section>
+
+<section id="connect"><div class="wrap"><div class="contact"><div><div class="kicker">05 / Connect</div><h2>Stay connected.</h2><p>Follow the journey and join the conversation on Instagram.</p></div><a class="btn primary" href="https://www.instagram.com/thebrightboy_008/" target="_blank" rel="noopener">Instagram @thebrightboy_008 ↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year">2027</span> Ashraf Abdul. All rights reserved.</span><span>Wisdom · Faith · Learning · Growth</span></div></footer>
 <script>
-const langBtn=document.getElementById('lang');let language='en';function setLanguage(next){language=next;document.documentElement.lang=next;document.querySelectorAll('[data-en][data-sw]').forEach(el=>el.innerHTML=el.dataset[next]);langBtn.textContent=next==='en'?'SW':'EN'}langBtn.addEventListener('click',()=>setLanguage(language==='en'?'sw':'en'));
-const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
-document.getElementById('year').textContent=new Date().getFullYear();const topBtn=document.getElementById('top');window.addEventListener('scroll',()=>topBtn.classList.toggle('show',window.scrollY>450));topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
-</script></body></html>
+const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+document.getElementById('year').textContent=new Date().getFullYear();
+
+const reading = {
+ learning: {category:"Wisdom & learning", title:"The Habit of Learning", body:`<p>Learning is not limited to a classroom. It is a process of noticing, asking questions, checking information and practising what you understand.</p><h4>Start with curiosity</h4><p>When something is unfamiliar, write down what you want to know. Turn a large subject into smaller questions. A clear question gives your reading a direction.</p><h4>Learn actively</h4><p>Do not only reread a page. Close the book and explain the main idea in your own words. Make a short note, find an example and practise using the idea.</p><h4>Keep a steady routine</h4><p>Choose a realistic time for learning and protect it from distractions. Small, regular sessions are easier to maintain than an ambitious plan you quickly abandon.</p><p><strong>Reflection:</strong> What is one question you can investigate today?</p>`},
+ character: {category:"Faith & reflection", title:"Knowledge and Good Character", body:`<p>Knowledge is valuable, but the way it is used matters. Learning should make a person more thoughtful, honest and responsible—not arrogant.</p><h4>Be humble</h4><p>Accept that no one knows everything. Listen carefully, ask when you do not understand and be willing to correct a mistake.</p><h4>Check what you share</h4><p>Before passing on a claim, verify its source and context. This is especially important when discussing religion. Refer to the Qur’an, authentic teachings and reliable scholars rather than presenting personal opinion as religious fact.</p><h4>Put good ideas into practice</h4><p>Let knowledge improve everyday conduct: keep promises, speak truthfully, respect others and use your skills to benefit people.</p><p><strong>Reflection:</strong> How can something you learned improve your actions?</p>`},
+ discipline: {category:"Personal development", title:"Discipline Over Excuses", body:`<p>Discipline is the practice of doing what matters consistently, including when motivation is low. It is built through manageable actions, not dramatic promises.</p><h4>Choose a clear priority</h4><p>Write down the one important task that deserves your attention first. If everything is a priority, nothing is.</p><h4>Make the first step small</h4><p>Break a difficult task into an action you can begin now: open the lesson, read one page or organise your notes.</p><h4>Review without making excuses</h4><p>At the end of the day, ask what worked, what interrupted your plan and what you will change tomorrow. Be honest without being harsh with yourself.</p><p><strong>Reflection:</strong> What small promise can you keep today?</p>`},
+ science: {category:"Science & technology", title:"Think Like a Problem Solver", body:`<p>Good problem solving begins by separating what you know from what you assume. A careful thinker observes first and reaches conclusions only when the evidence supports them.</p><h4>Define the problem</h4><p>Describe exactly what is happening. Avoid vague statements. Identify the conditions, limits and result you want.</p><h4>Gather evidence</h4><p>Use reliable sources, measurements or repeatable observations. Compare explanations and look for information that could prove your first idea wrong.</p><h4>Test and improve</h4><p>Try a safe, simple approach, record the result and adjust. In technology, document changes so you can identify what caused a result.</p><p><strong>Reflection:</strong> What evidence would help you solve a problem you are facing?</p>`},
+ english: {category:"English learning", title:"Build Your English Every Day", body:`<p>Language improves through regular use. You do not need to understand every word before you begin reading or speaking.</p><h4>Collect useful vocabulary</h4><p>Choose a few words from a short article. Write each word, its meaning and one original sentence. Review the words later in the week.</p><h4>Read and summarise</h4><p>Read a short passage, then explain its main idea in simple English. This builds comprehension and helps you organise thoughts.</p><h4>Practise speaking</h4><p>Describe your day, explain a topic or read your notes aloud. Focus on communicating clearly. Correct one recurring mistake at a time.</p><p><strong>Reflection:</strong> Can you describe one thing you learned today in three English sentences?</p>`}
+};
+const reader=document.getElementById('reader'),readerTitle=document.getElementById('reader-title'),readerBody=document.getElementById('reader-body'),readerCategory=document.getElementById('reader-category');
+document.querySelectorAll('[data-book]').forEach(button=>button.addEventListener('click',()=>{
+ const book=reading[button.dataset.book]; if(!book)return;
+ readerCategory.textContent=book.category;readerTitle.textContent=book.title;readerBody.innerHTML=book.body;
+ reader.classList.add('open');reader.scrollIntoView({behavior:'smooth',block:'start'});
+}));
+document.getElementById('close-reader').addEventListener('click',()=>reader.classList.remove('open'));
+
+</script>
+</body>
+</html>
